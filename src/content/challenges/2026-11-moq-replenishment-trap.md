@@ -11,6 +11,11 @@ solutions:
     author: "Alireza Soroudi"
     affiliation: "optexpert.org"
     url: "https://www.linkedin.com/pulse/ordering-turkey-thanksgiving-via-cp-alireza-soroudi-phd-w6gsf/"
+  - title: "Bob+OPL CPLEX"
+    author: "Alex Fleischer"
+    affiliation: "IBM"
+    email: afleischer@fr.ibm.com
+    url: "/challenge-solutions/challenge2026nov.boboplcplex.alexfleischer.pdf"
 ---
 
 A supplier can have the lowest price per unit and still be the wrong choice for a particular replenishment decision. Fixed ordering charges, minimum order quantities (MOQs), and lead times interact across periods. This challenge asks you to find the least-cost purchase plan for a small warehouse that serves deterministic weekly demand, but orders from suppliers on different terms.
