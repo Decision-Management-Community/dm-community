@@ -24,6 +24,7 @@ const profileUrls = new Map([
   ['Kurt Cagle', 'https://substack.com/@kurtcagle'],
   ['Meinolf Sellmann', 'https://www.linkedin.com/in/meinolf-sellmann/'],
   ['Michael Fieg', 'https://www.linkedin.com/in/michaelfieg/'],
+  ['Jens Schulz', 'https://www.linkedin.com/in/jens-schulz-822753134/'],
   ['Neel Sundaresan', 'https://www.linkedin.com/in/neel-sundaresan-a964a2/'],
   ['Nick Saraev', 'https://www.linkedin.com/in/nick-saraev/'],
   ['Rod Johnson', 'https://medium.com/@springrod?source=post_page---byline--616ccde93533-----------------------------------------'],
