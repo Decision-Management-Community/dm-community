@@ -21,6 +21,7 @@ const canonicalNames = new Map([
 const profileUrls = new Map([
   ['Adam DeJans Jr.', '/contributors/adam-dejans-jr/'],
   ['Aakash Gupta', 'https://substack.com/@aakashgupta'],
+  ['Akeel Attar', 'https://www.linkedin.com/in/akeel-attar-b472a3/'],
   ['Kurt Cagle', 'https://substack.com/@kurtcagle'],
   ['Meinolf Sellmann', 'https://www.linkedin.com/in/meinolf-sellmann/'],
   ['Michael Fieg', 'https://www.linkedin.com/in/michaelfieg/'],
