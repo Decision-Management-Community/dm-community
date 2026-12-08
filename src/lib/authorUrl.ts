@@ -22,6 +22,7 @@ const profileUrls = new Map([
   ['Adam DeJans Jr.', '/contributors/adam-dejans-jr/'],
   ['Aakash Gupta', 'https://substack.com/@aakashgupta'],
   ['Akeel Attar', 'https://www.linkedin.com/in/akeel-attar-b472a3/'],
+  ['François LABURTHE', 'https://www.linkedin.com/in/fran%C3%A7ois-laburthe-b425a0/'],
   ['Kurt Cagle', 'https://substack.com/@kurtcagle'],
   ['Meinolf Sellmann', 'https://www.linkedin.com/in/meinolf-sellmann/'],
   ['Michael Fieg', 'https://www.linkedin.com/in/michaelfieg/'],
