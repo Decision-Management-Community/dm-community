@@ -25,7 +25,7 @@ const { Content } = await render(entry);
 const commentsByPost = legacyComments as Record<string, LegacyComment[]>;
 const archivedComments = commentsByPost[entry.id] ?? [];
 const displayAuthor = canonicalAuthorName(entry.data.author);
-const profile = authorUrl(displayAuthor);
+const profile = entry.data.authorUrl ?? authorUrl(displayAuthor);
 const profileExternal = Boolean(profile?.startsWith('http'));
 
 const migratedSource = entry.data.sourceUrl ? migrateLegacyUrl(entry.data.sourceUrl) : undefined;

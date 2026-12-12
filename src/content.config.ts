@@ -208,6 +208,7 @@ const news = defineCollection({
     title: z.string(),
     date: z.coerce.date(),
     author: z.string().optional(),
+    authorUrl: z.string().url().optional(),
     image: z.string().optional(),
     summary: z.string().optional(),
     tags: z.array(z.string()).default([]),

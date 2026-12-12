@@ -15,6 +15,7 @@ practitioners, retrospectives, industry-report commentary, and similar community
 | `title` | string | yes | |
 | `date` | date (`YYYY-MM-DD`) | yes | |
 | `author` | string | no | Who wrote it, if known |
+| `authorUrl` | string (URL) | no | Author link for this post, overriding the default profile link |
 | `summary` | string | no | Short text shown directly below the title on news cards |
 | `tags` | array of strings | no | Free-form topic tags, e.g. `["AI", "Standards"]` |
 | `sourceUrl` | string (URL) | no | External source being discussed; do not use the retired community site as a source |
