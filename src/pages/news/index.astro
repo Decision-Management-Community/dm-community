@@ -78,7 +78,7 @@ const directNewsHref = (sourceUrl: string) => {
       <div class="card-grid">
         {byYear.get(year)!.map((p) => {
           const displayAuthor = canonicalAuthorName(p.data.author);
-          const profile = authorUrl(displayAuthor);
+          const profile = p.data.authorUrl ?? authorUrl(displayAuthor);
           const archivedComments = archivedCommentsByPost[p.id] ?? [];
           const giscusComments = giscusCommentsByPost[p.id];
           const commentCount = archivedComments.length + (giscusComments?.count ?? 0);
