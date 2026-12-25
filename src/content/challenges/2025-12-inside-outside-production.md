@@ -25,4 +25,8 @@ Help a manufacturer decide, for each demanded product, how much to produce inter
 
 The manufacturer also wants to weigh production decisions against longer-term resource availability and uncertain future demand, rather than optimizing purely for the current period.
 
+Here is an example of input data with products, resources, and capacity requirements:
+
+![Product demand and inside and outside costs, resource capacities, and required capacity by product and resource](/images/inside-outside-production-input-data.png)
+
 Send your solutions to [DecisionManagementCommunity@gmail.com](mailto:DecisionManagementCommunity@gmail.com), or [open a pull request](https://github.com/Decision-Management-Community/dm-community/blob/main/CONTRIBUTING.md) to add yours here.
